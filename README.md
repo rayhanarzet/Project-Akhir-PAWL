@@ -3,8 +3,6 @@
   <!-- Logo Plogee -->
   <img src="public/images/logo.png" alt="Plogee Logo" width="220"/>
 
-  # 🌱 Plogee
-
   ### Small Actions, Big Impact.
 
   **Gamified Environmental Action Platform**
@@ -378,26 +376,26 @@ flowchart LR
 
 <div align="center">
 
-  **Plogee Development Team**
+**Plogee Development Team**
 
-  Pemrograman Aplikasi Web Lanjut
+Pemrograman Aplikasi Web Lanjut  
+Fakultas Ilmu Komputer — Universitas Brawijaya  
+2026
 
-  Fakultas Ilmu Komputer — Universitas Brawijaya
+| No. | Nama Anggota | NIM |
+| :---: | :--- | :---: |
+| 1 | Azriel Edbert Kusuma Polin | 235150701111035 |
+| 2 | Nada Husayna | 245150700111005 |
+| 3 | Nayla Rayhana Zahrany | 245150701111005 |
+| 4 | Muhammad Farhan Muzakkiy | 245051707111048 |
 
-  <a href="https://github.com/rayhanarzet/Project-Akhir-PAWL/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=rayhanarzet/Project-Akhir-PAWL" alt="Contributors"/>
-  </a>
+<a href="https://github.com/rayhanarzet/Project-Akhir-PAWL/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=rayhanarzet/Project-Akhir-PAWL" alt="Contributors"/>
+</a>
 
-  <br/><br/>
-
-  [View All Contributors](https://github.com/rayhanarzet/Project-Akhir-PAWL/graphs/contributors)
-
-  ![Contributors](https://img.shields.io/github/contributors/rayhanarzet/Project-Akhir-PAWL?style=flat-square&color=27834C)
-  ![Last Commit](https://img.shields.io/github/last-commit/rayhanarzet/Project-Akhir-PAWL?style=flat-square&color=27834C)
-  ![Repo Size](https://img.shields.io/github/repo-size/rayhanarzet/Project-Akhir-PAWL?style=flat-square&color=27834C)
+[View All Contributors](https://github.com/rayhanarzet/Project-Akhir-PAWL/graphs/contributors)
 
 </div>
-
 ---
 
 <div align="center">
